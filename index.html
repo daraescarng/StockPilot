@@ -1,0 +1,196 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | StockPilot</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="demo.js" defer></script>
+    <script src="app.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg?v=1"></head>
+<body>
+
+<aside class="sidebar" id="sidebar">
+    <div class="brand">
+        <div class="brand-icon">
+            <i data-lucide="package-check"></i>
+        </div>
+        <div>
+            <h2>StockPilot</h2>
+            <small>Business Management</small>
+        </div>
+    </div>
+
+    <div class="nav-label">WORKSPACE</div>
+
+    <nav>
+        <a href="index.html" class="active">
+            <i data-lucide="layout-dashboard"></i> Dashboard
+        </a>
+        <a href="pos.html">
+            <i data-lucide="shopping-cart"></i> Point of Sale
+        </a>
+        <a href="products.html">
+            <i data-lucide="package"></i> Products
+        </a>
+        <a href="inventory.html">
+            <i data-lucide="boxes"></i> Inventory
+        </a>
+        <a href="sales.html">
+            <i data-lucide="receipt"></i> Sales History
+        </a>
+        <a href="reports.html">
+            <i data-lucide="chart-no-axes-combined"></i> Reports
+        </a>
+
+        <div class="nav-label">PREFERENCES</div>
+
+        <a href="settings.html">
+            <i data-lucide="settings"></i> Settings
+        </a>
+        <button id="theme-toggle">
+            <i data-lucide="moon"></i> Change Theme
+        </button>
+    </nav>
+
+    <div class="sidebar-footer">
+        <div class="avatar">A</div>
+        <div>
+            <strong>Administrator</strong>
+            <small>Demo Workspace</small>
+        </div>
+    </div>
+</aside>
+
+<main class="main">
+    <header class="topbar">
+        <div class="header-left">
+            <button class="icon-button" id="menu-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+            <span>Overview</span>
+        </div>
+        <span id="current-date"></span>
+    </header>
+
+    <section class="content">
+        <div class="page-heading">
+            <div>
+                <h1>Business Overview</h1>
+                <p>Monitor your sales, products and inventory in one place.</p>
+            </div>
+            <a href="pos.html" class="primary-button">
+                <i data-lucide="plus"></i> New Sale
+            </a>
+        </div>
+
+        <div class="stats-grid">
+            <article class="stat-card">
+                <div class="stat-icon green">
+                    <i data-lucide="wallet"></i>
+                </div>
+                <p>Today's Revenue</p>
+                <h2 id="revenue">â‚±0.00</h2>
+                <small>Sales recorded today</small>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-icon blue">
+                    <i data-lucide="shopping-bag"></i>
+                </div>
+                <p>Today's Transactions</p>
+                <h2 id="transactions">0</h2>
+                <small>Completed purchases</small>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-icon purple">
+                    <i data-lucide="package"></i>
+                </div>
+                <p>Total Products</p>
+                <h2 id="product-count">0</h2>
+                <small>Registered products</small>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-icon orange">
+                    <i data-lucide="triangle-alert"></i>
+                </div>
+                <p>Low Stock Items</p>
+                <h2 id="low-stock">0</h2>
+                <small>Requires attention</small>
+            </article>
+        </div>
+
+        <div class="dashboard-grid">
+            <article class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Sales Overview</h3>
+                        <p>Revenue over the last 7 days</p>
+                    </div>
+                    <i data-lucide="chart-column"></i>
+                </div>
+                <div class="chart" id="sales-chart"></div>
+            </article>
+
+            <article class="panel">
+                <div class="panel-heading">
+                    <h3>Quick Actions</h3>
+                </div>
+                <div class="quick-actions">
+                    <a href="pos.html">
+                        <i data-lucide="shopping-cart"></i>
+                        Start a Sale
+                    </a>
+                    <a href="products.html">
+                        <i data-lucide="package-plus"></i>
+                        Add Product
+                    </a>
+                    <a href="inventory.html">
+                        <i data-lucide="boxes"></i>
+                        Manage Stock
+                    </a>
+                    <a href="reports.html">
+                        <i data-lucide="file-chart-column"></i>
+                        View Reports
+                    </a>
+                </div>
+            </article>
+        </div>
+
+        <article class="panel">
+            <div class="panel-heading">
+                <div>
+                    <h3>Recent Transactions</h3>
+                    <p>Your latest completed sales</p>
+                </div>
+                <a href="sales.html" class="text-link">View all</a>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Transaction ID</th>
+                            <th>Date</th>
+                            <th>Payment Method</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recent-sales"></tbody>
+                </table>
+            </div>
+        </article>
+
+        <footer>
+            Â© 2026 StockPilot. Smarter sales. Better inventory.
+        </footer>
+    </section>
+</main>
+
+</body>
+</html>
+

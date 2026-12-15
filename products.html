@@ -1,0 +1,84 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | StockPilot</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="demo.js" defer></script>
+    <script src="app.js" defer></script>
+<script src="store.js" defer></script><link rel="icon" type="image/svg+xml" href="./favicon.svg?v=1"></head>
+<body>
+
+<aside class="sidebar" id="sidebar">
+    <div class="brand">
+        <div class="brand-icon">
+            <i data-lucide="package-check"></i>
+        </div>
+        <div>
+            <h2>StockPilot</h2>
+            <small>Business Management</small>
+        </div>
+    </div>
+
+    <div class="nav-label">WORKSPACE</div>
+
+    <nav>
+        <a href="index.html" >
+            <i data-lucide="layout-dashboard"></i> Dashboard
+        </a>
+        <a href="pos.html">
+            <i data-lucide="shopping-cart"></i> Point of Sale
+        </a>
+        <a href="products.html" class="active">
+            <i data-lucide="package"></i> Products
+        </a>
+        <a href="inventory.html">
+            <i data-lucide="boxes"></i> Inventory
+        </a>
+        <a href="sales.html">
+            <i data-lucide="receipt"></i> Sales History
+        </a>
+        <a href="reports.html">
+            <i data-lucide="chart-no-axes-combined"></i> Reports
+        </a>
+
+        <div class="nav-label">PREFERENCES</div>
+
+        <a href="settings.html">
+            <i data-lucide="settings"></i> Settings
+        </a>
+        <button id="theme-toggle">
+            <i data-lucide="moon"></i> Change Theme
+        </button>
+    </nav>
+
+    <div class="sidebar-footer">
+        <div class="avatar">A</div>
+        <div>
+            <strong>Administrator</strong>
+            <small>Demo Workspace</small>
+        </div>
+    </div>
+</aside>
+
+<main class="main">
+    <header class="topbar">
+        <div class="header-left">
+            <button class="icon-button" id="menu-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+            <span>Products</span>
+        </div>
+        <span id="current-date"></span>
+    </header>
+
+    <section class="content" id="page-content"></section>
+</main>
+
+</body>
+</html>
+
+

@@ -1,0 +1,16 @@
+node_modules/
+.vscode/
+.env
+.env.*
+*.bak
+*.zip
+*.ps1
+*backup*
+*.log
+*.pem
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+.dev.vars
+.DS_Store
+Thumbs.db
