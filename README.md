@@ -51,3 +51,45 @@ StockPilot uses browser-based local storage. This version is a standalone portfo
 ---
 
 StockPilot © 2026. Personal Portfolio Project.
+
+## Application Screenshots
+
+### Business Dashboard
+Monitor revenue, transactions, and inventory performance.
+
+![Dashboard](screenshots/dashboard.png)
+
+### Point of Sale
+Process customer purchases and calculate payments and change.
+
+![Point of Sale](screenshots/pos.png)
+
+### Product Management
+Manage product categories, prices, and stock quantities.
+
+![Products](screenshots/products.png)
+
+### Inventory Management
+Monitor stock levels and adjust inventory.
+
+![Inventory](screenshots/inventory.png)
+
+### Sales History
+Review completed transactions and print receipts.
+
+![Sales History](screenshots/sales.png)
+
+### Reports and Analytics
+Analyze revenue, gross profit, and product performance.
+
+![Reports](screenshots/reports.png)
+
+### Business Settings
+Customize business information and manage data backups.
+
+![Settings](screenshots/settings.png)
+
+### Dark Mode
+Enjoy a comfortable alternative interface.
+
+![Dark Mode](screenshots/dark-mode.png)
